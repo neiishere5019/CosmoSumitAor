@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build output
+client/dist/
+server/dist/
+dist/
+
+# local state — never commit user data
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# logs & OS / editor noise
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.tsbuildinfo

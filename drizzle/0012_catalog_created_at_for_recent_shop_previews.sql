@@ -1,0 +1,1 @@
+ALTER TABLE catalog ADD COLUMN catalog_created_at INTEGER NOT NULL DEFAULT 0;
